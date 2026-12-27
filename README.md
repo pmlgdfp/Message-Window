@@ -6,6 +6,14 @@ All the messages in a window with tabs.
 
 ![Message Window](images/message-window.png)
 
+## Install and use, in short
+
+1. Download [`Message-Window-Setup.exe`](download/Message-Window-Setup.exe?raw=true), close EuroScope and open the installer. Choose the **Plugins** folder of the package of your vACC.
+2. Open EuroScope: **OTHER SET** > **Plug-ins...** > **Load** > **Message-Window.dll**. In the same window, move your displays to the list **Allowed to draw on types**.
+3. The window appears on the radar. Type `.LFRMSG` and press <kbd>Enter</kbd> to close it or open it again.
+
+## Introduction
+
 ### What it is
 
 The **Message Window** gathers the frequency, the private chats and the notices in one window.

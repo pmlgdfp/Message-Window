@@ -6,6 +6,14 @@ As mensagens todas numa janela com separadores.
 
 ![Message Window](images/message-window.png)
 
+## Instalar e usar, em resumo
+
+1. Descarrega [`Message-Window-Setup.exe`](download/Message-Window-Setup.exe?raw=true), fecha o EuroScope e abre o instalador. Escolhe a pasta **Plugins** do pacote da tua vACC.
+2. Abre o EuroScope: **OTHER SET** > **Plug-ins...** > **Load** > **Message-Window.dll**. Na mesma janela, passa os teus ecrãs para a lista **Allowed to draw on types**.
+3. A janela aparece no radar. Escreve `.LFRMSG` e carrega em <kbd>Enter</kbd> para a fechar ou voltar a abrir.
+
+## Introdução
+
 ### O que é
 
 A **Message Window** junta a frequência, as conversas privadas e os avisos numa só janela.
