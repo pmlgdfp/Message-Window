@@ -1,0 +1,4 @@
+block MESSAGE-WINDOW
+lines TopSky.dll TopSkySettingsLocal.txt
+Window_MsgIn=0
+end

@@ -63,6 +63,16 @@ Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um*
 1. Fecha o EuroScope.
 2. Copia **Message-Window.dll** para a pasta **Plugins** do pacote da tua vACC. Não mudes o nome do ficheiro: é o nome que diz ao plugin que parte tem de ligar.
 
+### Linhas das definições
+
+Só à mão. O rápido e o instalador já as juntam.
+
+Assim a janela de mensagens recebidas do TopSky fica fechada ao abrir.
+
+| Ficheiro | Onde | O que escrever |
+|---|---|---|
+| `TopSkySettingsLocal.txt` (pasta do TopSky) | No princípio | `Window_MsgIn=0` |
+
 ### Ligar o plugin no EuroScope
 
 Só no modo normal e à mão. O rápido já faz isto.
