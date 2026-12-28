@@ -2,13 +2,15 @@
 
 All the messages in a window with tabs.
 
-**English** · [Português](README.pt.md) · [Download](download) · [Manual in PDF](manual/Message-Window-Manual-EN.pdf)
+**English** · [Português](README.pt.md) · [Download](https://github.com/pmlgdfp/Message-Window/releases/latest) · [Manual in PDF](manual/Message-Window-Manual-EN.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/Message-Window/total?label=downloads)
 
 ![Message Window](images/message-window.png)
 
 ## Install and use, in short
 
-1. Download [`Message-Window-Quick.exe`](download/Message-Window-Quick.exe?raw=true), close EuroScope and double-click it. It installs everything by itself.
+1. Download [`Message-Window-Quick.exe`](https://github.com/pmlgdfp/Message-Window/releases/latest/download/Message-Window-Quick.exe), close EuroScope and double-click it. It installs everything by itself.
 2. Open EuroScope: it is already on.
 3. The window appears on the radar. Type `.LFRMSG` and press <kbd>Enter</kbd> to close it or open it again.
 
@@ -33,14 +35,14 @@ The **Message Window** gathers the frequency, the private chats and the notices 
 
 ### What there is to download
 
-Everything is on the project page, in the folder [`download`](download). Choose **one** of these files:
+Everything is on the project page, in [Releases](https://github.com/pmlgdfp/Message-Window/releases/latest). Choose **one** of these files:
 
 | File | What it is for |
 |---|---|
-| [`Message-Window-Quick.exe`](download/Message-Window-Quick.exe?raw=true) | Quick. Double-click it and it is done: it finds EuroScope, installs the tool and switches it on. Double-click it again to take it out. |
-| [`Message-Window-Setup.exe`](download/Message-Window-Setup.exe?raw=true) | Normal. Installer where you choose the folder. |
-| [`Message-Window.zip`](download/Message-Window.zip?raw=true) | The plug-in, this manual and the licences, to copy by hand. |
-| [`Message-Window.dll`](download/Message-Window.dll?raw=true) | Only the plug-in. |
+| [`Message-Window-Quick.exe`](https://github.com/pmlgdfp/Message-Window/releases/latest/download/Message-Window-Quick.exe) | Quick. Double-click it and it is done: it finds EuroScope, installs the tool and switches it on. Double-click it again to take it out. |
+| [`Message-Window-Setup.exe`](https://github.com/pmlgdfp/Message-Window/releases/latest/download/Message-Window-Setup.exe) | Normal. Installer where you choose the folder. |
+| [`Message-Window.zip`](https://github.com/pmlgdfp/Message-Window/releases/latest/download/Message-Window.zip) | The plug-in, this manual and the licences, to copy by hand. |
+| [`Message-Window.dll`](https://github.com/pmlgdfp/Message-Window/releases/latest/download/Message-Window.dll) | Only the plug-in. |
 
 ### The quick way
 
